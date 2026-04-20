@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/sms-app/static/css/main.7f62b1f1.css",
+    "main.js": "/sms-app/static/js/main.48d1ef86.js",
+    "static/js/488.a04de2b0.chunk.js": "/sms-app/static/js/488.a04de2b0.chunk.js",
+    "index.html": "/sms-app/index.html",
+    "main.7f62b1f1.css.map": "/sms-app/static/css/main.7f62b1f1.css.map",
+    "main.48d1ef86.js.map": "/sms-app/static/js/main.48d1ef86.js.map",
+    "488.a04de2b0.chunk.js.map": "/sms-app/static/js/488.a04de2b0.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.7f62b1f1.css",
+    "static/js/main.48d1ef86.js"
+  ]
+}
